@@ -1,0 +1,67 @@
+{
+  "kind": "collectionType",
+  "collectionName": "orders",
+  "info": {
+    "singularName": "order",
+    "pluralName": "orders",
+    "displayName": "Order",
+    "description": "Customer orders/applications"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "order_number": {
+      "type": "integer",
+      "unique": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["new", "contacted", "confirmed", "delivered", "cancelled"],
+      "default": "new",
+      "required": true
+    },
+    "customer_name": {
+      "type": "string",
+      "required": true
+    },
+    "customer_phone": {
+      "type": "text",
+      "required": true
+    },
+    "customer_email": {
+      "type": "email"
+    },
+    "delivery_type": {
+      "type": "enumeration",
+      "enum": ["moscow_free", "moscow_paid", "russia"],
+      "required": true
+    },
+    "delivery_address": {
+      "type": "text"
+    },
+    "delivery_date": {
+      "type": "string"
+    },
+    "comment": {
+      "type": "text"
+    },
+    "items": {
+      "type": "json",
+      "required": true
+    },
+    "total": {
+      "type": "integer",
+      "required": true
+    },
+    "ip_hash": {
+      "type": "string"
+    },
+    "telegram_msg_id": {
+      "type": "string"
+    },
+    "manager_name": {
+      "type": "string"
+    }
+  }
+}

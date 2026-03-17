@@ -1,0 +1,54 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_configs",
+  "info": {
+    "singularName": "site-config",
+    "pluralName": "site-configs",
+    "displayName": "Site Config",
+    "description": "Global site settings: contacts, delivery info, policies"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "phone": {
+      "type": "string"
+    },
+    "whatsapp": {
+      "type": "string"
+    },
+    "telegram": {
+      "type": "string"
+    },
+    "instagram": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "working_hours": {
+      "type": "string"
+    },
+    "delivery_moscow_free": {
+      "type": "text"
+    },
+    "delivery_moscow_paid": {
+      "type": "text"
+    },
+    "delivery_russia": {
+      "type": "text"
+    },
+    "returns_policy": {
+      "type": "richtext"
+    },
+    "about_text": {
+      "type": "richtext"
+    },
+    "privacy_policy": {
+      "type": "richtext"
+    },
+    "offer_agreement": {
+      "type": "richtext"
+    }
+  }
+}
